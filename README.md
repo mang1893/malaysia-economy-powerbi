@@ -65,7 +65,7 @@ RETURN CALCULATE ( MAX ( OPR[OPR] ), OPR[Decision date] = LastDecision )
 
 ## How to open and refresh
 
-1. Download `Bank negara dashboard.pbix` and open it in Power BI Desktop (Windows).
+1. Download `Bank negara dashboard.pbix` to open the finished report in Power BI Desktop (Windows), or `Bank negara dashboard.pbit` to start from the template and load fresh data from the live links.
 2. Choose **Home → Refresh** to pull the latest CSV data.
 3. Add any new OPR decision to the OPR table in **Transform data**.
 
